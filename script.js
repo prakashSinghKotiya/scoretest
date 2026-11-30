@@ -168,7 +168,7 @@ async function start(){
     }
 
     
-    document.getElementById("greeting").textContent =  "WECOME" + profile.nickname + "YOURTEAM :"+ profile.team
+    document.getElementById("greeting").textContent =  `WECOME :${profile.nickname}  YOUR-FAV-TEAM :${profile.team}`
     renderTable(computeTable(data.teams , data.matches) , profile.team)
 
   
