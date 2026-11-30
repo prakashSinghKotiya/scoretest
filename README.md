@@ -2,7 +2,7 @@
 Download the repository to your local machine, then open the project folder in VS Code and launch index.html using the Live Server extension.
 
 # Ai used 
-used antigravity 
+used antigravity for css realated thing and the overall flow as i use react for regular frontend related thing .
 
 # FLOW 
 * index.html consist of html element with table and matches section with input form and a dialog section
