@@ -1,0 +1,21 @@
+{
+  "tournament": "street cricket tournament",
+  "teams": [
+    "csk",
+    "MI",
+    "RR",
+    "KINGS",
+    "KKR"
+  ],
+  "matches": [
+    { "id": 1, "date": "2026-11-01", "teamA": "csk",  "scoreA": 78, "teamB": "MI",  "scoreB": 65 },
+    { "id": 2, "date": "2026-11-02", "teamA": "RR", "scoreA": 90, "teamB": "KINGS", "scoreB": 90 },
+    { "id": 3, "date": "2026-11-03", "teamA": "csk",  "scoreA": 82, "teamB": "RR", "scoreB": 70 },
+    { "id": 4, "date": "2026-11-04", "teamA": "MI",  "scoreA": 74, "teamB": "KINGS", "scoreB": 80 },
+    { "id": 5, "date": "2026-11-05", "teamA": "csk",  "scoreA": 60, "teamB": "KINGS", "scoreB": 66 },
+    { "id": 6, "date": "2026-11-06", "teamA": "MI",  "scoreA": 88, "teamB": "RR", "scoreB": 72 },
+    { "id": 7, "date": "2026-11-07", "teamA": "RR", "scoreA": 77, "teamB": "csk",   "scoreB": 85 },
+    { "id": 8, "date": "2026-11-08", "teamA": "KINGS", "scoreA": 91, "teamB": "MI",  "scoreB": null },
+    { "id": 9, "date": "2026-11-09", "teamA": "MI",  "scoreA": 71, "teamB": "RR", "scoreB": 71 }
+  ]
+}

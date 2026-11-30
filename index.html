@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Street Cricket Points Table</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Street Cricket Points Table</h1>
+    <p id="greeting"></p>
+  </header>
+
+  <main>
+    <p id="error" class="error" hidden></p>
+
+    <section>
+      <h2>Points Table</h2>
+      <div class="table-wrap">
+        <table id="table">
+          <thead>
+            <tr>
+              <th>#</th><th class="left">Team</th><th>P</th><th>W</th>
+              <th>L</th><th>T</th><th>Pts</th><th>RD</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+      <p class="hint">P = Played, W = Won, L = Lost, T = Tied, RD = Run Difference</p>
+    </section>
+
+    <section>
+      <h2>Matches</h2>
+      <ul id="matches" class="matches"></ul>
+    </section>
+
+    <button id="reset" type="button" class="link">Change nickname / team</button>
+  </main>
+
+  <dialog id="welcome">
+    <form id="step1" method="dialog">
+      <h2>Welcome! (1/2)</h2>
+      <label for="nick">Your nickname</label>
+      <input id="nick" maxlength="20" autocomplete="off" required>
+      <button type="submit">Next</button>
+    </form>
+    <form id="step2" method="dialog" hidden>
+      <h2>Almost there (2/2)</h2>
+      <label for="fav">Your favourite team</label>
+      <select id="fav" required></select>
+      <button type="submit">Show table</button>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
